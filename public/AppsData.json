@@ -1,0 +1,363 @@
+[
+  {
+    "image": " https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_QPMigsplCbHWt2Z81x3MMDtwO5tJpdeDeA&s ",
+    "title": "Productivity App",
+    "companyName": "TechSolutions",
+    "id": 1,
+    "description": "A productivity app to help manage tasks and increase efficiency.",
+    "size": 25.4,
+    "reviews": 150,
+    "ratingAvg": 4.2,
+    "downloads": 5000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 15 },
+      { "name": "3 star", "count": 30 },
+      { "name": "4 star", "count": 50 },
+      { "name": "5 star", "count": 45 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCgFOgciQ2YqYL5Xvnn62FXhb_vdImVZ4c1Q&s",
+    "title": "Fitness Tracker",
+    "companyName": "HealthTech",
+    "id": 2,
+    "description": "Track your fitness goals and monitor progress easily.",
+    "size": 30.2,
+    "reviews": 200,
+    "ratingAvg": 4.5,
+    "downloads": 8000,
+    "ratings": [
+      { "name": "1 star", "count": 5 },
+      { "name": "2 star", "count": 10 },
+      { "name": "3 star", "count": 20 },
+      { "name": "4 star", "count": 70 },
+      { "name": "5 star", "count": 95 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-uO_E6DTTe0Q3sETxI0EBXptIiuNnhho6PQ&s",
+    "title": "Photo Editor",
+    "companyName": "CreativeSoft",
+    "id": 3,
+    "description": "Edit your photos with powerful tools and filters.",
+    "size": 45.7,
+    "reviews": 320,
+    "ratingAvg": 4.0,
+    "downloads": 12000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 100 },
+      { "name": "5 star", "count": 80 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhvqvUK9Ros_DqVTuB69Z4VBdoIkxMj_5Ytg&s",
+    "title": "Language Learning",
+    "companyName": "EduWorld",
+    "id": 4,
+    "description": "Learn new languages with interactive lessons and quizzes.",
+    "size": 60.3,
+    "reviews": 180,
+    "ratingAvg": 4.3,
+    "downloads": 6500,
+    "ratings": [
+      { "name": "1 star", "count": 8 },
+      { "name": "2 star", "count": 12 },
+      { "name": "3 star", "count": 25 },
+      { "name": "4 star", "count": 60 },
+      { "name": "5 star", "count": 75 }
+    ]
+  },
+  {
+    "image": "https://cdn.media.amplience.net/i/canon/canon-club-print-family-recipe-book-1-16x9_5aabd3c65cc1471abfbac5bcec354dd3?$media-collection-full-dt-jpg$",
+    "title": "Recipe Book",
+    "companyName": "CulinaryArts",
+    "id": 5,
+    "description": "Discover and save delicious recipes from around the world.",
+    "size": 15.8,
+    "reviews": 95,
+    "ratingAvg": 4.6,
+    "downloads": 3200,
+    "ratings": [
+      { "name": "1 star", "count": 2 },
+      { "name": "2 star", "count": 3 },
+      { "name": "3 star", "count": 10 },
+      { "name": "4 star", "count": 30 },
+      { "name": "5 star", "count": 50 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRflHnoA-OwOJ_mbf8x5O132-MC-t0DWNozqQ&s",
+    "title": "Meditation App",
+    "companyName": "MindfulLife",
+    "id": 6,
+    "description": "Relax and focus with guided meditation sessions.",
+    "size": 20.5,
+    "reviews": 210,
+    "ratingAvg": 4.4,
+    "downloads": 7000,
+    "ratings": [
+      { "name": "1 star", "count": 5 },
+      { "name": "2 star", "count": 8 },
+      { "name": "3 star", "count": 20 },
+      { "name": "4 star", "count": 80 },
+      { "name": "5 star", "count": 97 }
+    ]
+  },
+  {
+    "image": "https://www.creativefabrica.com/wp-content/uploads/2022/04/07/Budget-Planner-12-Monthly-Budget-Book-Graphics-28602724-1-1-580x348.jpg",
+    "title": "Budget Planner",
+    "companyName": "FinancePro",
+    "id": 7,
+    "description": "Manage your finances and track expenses easily.",
+    "size": 10.2,
+    "reviews": 130,
+    "ratingAvg": 4.1,
+    "downloads": 4500,
+    "ratings": [
+      { "name": "1 star", "count": 12 },
+      { "name": "2 star", "count": 18 },
+      { "name": "3 star", "count": 25 },
+      { "name": "4 star", "count": 50 },
+      { "name": "5 star", "count": 25 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpHuS0pCpPmZoeZq4gSBz-_8nnrAF5oAHJzQ&s",
+    "title": "Travel Guide",
+    "companyName": "ExplorerApp",
+    "id": 8,
+    "description": "Plan your trips with comprehensive guides and tips.",
+    "size": 35.9,
+    "reviews": 170,
+    "ratingAvg": 4.3,
+    "downloads": 5200,
+    "ratings": [
+      { "name": "1 star", "count": 4 },
+      { "name": "2 star", "count": 6 },
+      { "name": "3 star", "count": 15 },
+      { "name": "4 star", "count": 80 },
+      { "name": "5 star", "count": 65 }
+    ]
+  },
+
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-HrtZFNy6VBqC-H5RSoNeCst_rCJ9fuxEUA&s",
+    "title": "Weather Watch",
+    "companyName": "SkyTech",
+    "id": 9,
+    "description": "Get real-time weather updates, forecasts and alerts.",
+    "size": 22.7,
+    "reviews": 175,
+    "ratingAvg": 4.3,
+    "downloads": 9000,
+    "ratings": [
+      { "name": "1 star", "count": 8 },
+      { "name": "2 star", "count": 12 },
+      { "name": "3 star", "count": 30 },
+      { "name": "4 star", "count": 70 },
+      { "name": "5 star", "count": 55 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU_rL9UCWQHbj-zocl437ijXIOg0SdKrsS4g&s",
+    "title": "Music Mixer",
+    "companyName": "TuneLab",
+    "id": 10,
+    "description": "Create your own music tracks with mixing tools.",
+    "size": 50.1,
+    "reviews": 260,
+    "ratingAvg": 4.1,
+    "downloads": 11000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 60 },
+      { "name": "4 star", "count": 90 },
+      { "name": "5 star", "count": 70 }
+    ]
+  },
+  {
+    "image": "https://neverstaystagnant.com/cdn/shop/products/WeeklyHabitTracker1_1500x.png?v=1644016583",
+    "title": "Habit Tracker",
+    "companyName": "LifeTrack",
+    "id": 11,
+    "description": "Build and monitor daily habits for self-improvement.",
+    "size": 18.4,
+    "reviews": 145,
+    "ratingAvg": 4.0,
+    "downloads": 7500,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 15 },
+      { "name": "3 star", "count": 35 },
+      { "name": "4 star", "count": 55 },
+      { "name": "5 star", "count": 30 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCBxrDKr1pDK4lYnui6uvWlzPuhFh301c5dA&s",
+    "title": "News Feed",
+    "companyName": "DailyInfo",
+    "id": 12,
+    "description": "Stay updated with news around the world.",
+    "size": 28.9,
+    "reviews": 230,
+    "ratingAvg": 4.2,
+    "downloads": 13000,
+    "ratings": [
+      { "name": "1 star", "count": 12 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 60 },
+      { "name": "4 star", "count": 90 },
+      { "name": "5 star", "count": 48 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDnCVO9mmti3CeJsl0DwvYDqOstlFjedPbjA&s",
+    "title": "Sleep Sounds",
+    "companyName": "CalmNight",
+    "id": 13,
+    "description": "Relax with ambient sounds and sleep aids.",
+    "size": 24.5,
+    "reviews": 205,
+    "ratingAvg": 4.4,
+    "downloads": 8500,
+    "ratings": [
+      { "name": "1 star", "count": 7 },
+      { "name": "2 star", "count": 10 },
+      { "name": "3 star", "count": 25 },
+      { "name": "4 star", "count": 80 },
+      { "name": "5 star", "count": 83 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAvCeNS8B0uh47VK3vqiL_RCNmI52hldnWcqLg41gq55EJItQw2a6AvX965tnXZgvbQOM&usqp=CAU",
+    "title": "Language Exchange",
+    "companyName": "LinguaLink",
+    "id": 14,
+    "description": "Practice languages with native speakers.",
+    "size": 42.3,
+    "reviews": 190,
+    "ratingAvg": 4.3,
+    "downloads": 7800,
+    "ratings": [
+      { "name": "1 star", "count": 9 },
+      { "name": "2 star", "count": 14 },
+      { "name": "3 star", "count": 30 },
+      { "name": "4 star", "count": 70 },
+      { "name": "5 star", "count": 67 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrwcNlycn9CbDbwqt3T-xUTo8qeHkvuDgG5Q&s",
+    "title": "Recipe Share",
+    "companyName": "CookNet",
+    "id": 15,
+    "description": "Share and discover recipes with other cooks.",
+    "size": 20.0,
+    "reviews": 150,
+    "ratingAvg": 4.5,
+    "downloads": 6000,
+    "ratings": [
+      { "name": "1 star", "count": 4 },
+      { "name": "2 star", "count": 8 },
+      { "name": "3 star", "count": 20 },
+      { "name": "4 star", "count": 50 },
+      { "name": "5 star", "count": 68 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQugqTslr26pR0gOm63_7TwTytUOA3lXvtrA&s",
+    "title": "Quiz Master",
+    "companyName": "BrainGames",
+    "id": 16,
+    "description": "Test your knowledge with fun quizzes.",
+    "size": 33.7,
+    "reviews": 280,
+    "ratingAvg": 4.2,
+    "downloads": 14000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 60 },
+      { "name": "4 star", "count": 110 },
+      { "name": "5 star", "count": 80 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc7IKgiLpzXvr2dCSYQPOrKPB7mzazbQeMBw&s",
+    "title": "Event Planner",
+    "companyName": "PlanIt",
+    "id": 17,
+    "description": "Organize and schedule events easily.",
+    "size": 27.2,
+    "reviews": 160,
+    "ratingAvg": 4.0,
+    "downloads": 7200,
+    "ratings": [
+      { "name": "1 star", "count": 14 },
+      { "name": "2 star", "count": 18 },
+      { "name": "3 star", "count": 35 },
+      { "name": "4 star", "count": 60 },
+      { "name": "5 star", "count": 33 }
+    ]
+  },
+  {
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448560/header.jpg?t=1731068094",
+    "title": "Mind Games",
+    "companyName": "PuzzleWorks",
+    "id": 18,
+    "description": "Brain teasers and puzzles for mental workout.",
+    "size": 29.8,
+    "reviews": 220,
+    "ratingAvg": 4.3,
+    "downloads": 10000,
+    "ratings": [
+      { "name": "1 star", "count": 9 },
+      { "name": "2 star", "count": 15 },
+      { "name": "3 star", "count": 50 },
+      { "name": "4 star", "count": 85 },
+      { "name": "5 star", "count": 61 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanSMoBrBdGQO6JnPKsYfqxPyJyxXXj9TOvw&s",
+    "title": "Stock Monitor",
+    "companyName": "FinanceWatch",
+    "id": 19,
+    "description": "Track stock prices and market news in real time.",
+    "size": 36.4,
+    "reviews": 240,
+    "ratingAvg": 4.1,
+    "downloads": 9500,
+    "ratings": [
+      { "name": "1 star", "count": 12 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 60 },
+      { "name": "4 star", "count": 95 },
+      { "name": "5 star", "count": 53 }
+    ]
+  },
+  {
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmubyTN-RsYSEM3HxKV8qDRM90ae543fy5Rw&s",
+    "title": "Vocabulary Builder",
+    "companyName": "WordWise",
+    "id": 20,
+    "description": "Learn and memorize new words daily.",
+    "size": 17.6,
+    "reviews": 130,
+    "ratingAvg": 4.2,
+    "downloads": 6800,
+    "ratings": [
+      { "name": "1 star", "count": 6 },
+      { "name": "2 star", "count": 10 },
+      { "name": "3 star", "count": 30 },
+      { "name": "4 star", "count": 50 },
+      { "name": "5 star", "count": 34 }
+    ]
+  }
+]
