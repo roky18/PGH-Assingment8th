@@ -2,15 +2,17 @@ import React from "react";
 import banner from "../assets/hero.png";
 import plyst from "../assets/Playstore.png";
 import Appst from "../assets/Appstore.png";
-import { Link, useLoaderData } from "react-router";
+import { Link } from "react-router";
 import AppsCard from "../Components/AppsCard";
+import useApps from "../Hooks/useApps";
 
 const Home = () => {
-  const apps = useLoaderData();
+  const { apps, loading, error } = useApps();
+
   const trendingapps = apps.slice(0, 8);
-  console.log(apps);
+
   return (
-    <div div className="max-w-[1600px] mx-auto">
+    <div className="max-w-[1600px] mx-auto">
       <div className="banner">
         <div className="bannerText ">
           <div className="hero bg-base-200">
@@ -30,18 +32,25 @@ const Home = () => {
                   impact.
                 </p>
                 <div className="flex gap-6 justify-center">
-                  <button className="btn px-4 py-6 bg-white text-black border-[#e5e5e5]">
-                    <span>
-                      <img src={plyst} alt="" />
-                    </span>
-                    Google Play
-                  </button>
-                  <button className="btn px-4 py-6 bg-white text-black border-[#e5e5e5]">
-                    <span>
-                      <img src={Appst} alt="" />
-                    </span>
-                    App Store
-                  </button>
+                  <a
+                    href="https://play.google.com/store/games?hl=en"
+                    target="blank"
+                  >
+                    <button className="btn px-4 py-6 bg-white text-black border-[#e5e5e5]">
+                      <span>
+                        <img src={plyst} alt="" />
+                      </span>
+                      Google Play
+                    </button>
+                  </a>
+                  <a href="https://www.apple.com/app-store/" target="blank">
+                    <button className="btn px-4 py-6 bg-white text-black border-[#e5e5e5]">
+                      <span>
+                        <img src={Appst} alt="" />
+                      </span>
+                      App Store
+                    </button>
+                  </a>
                 </div>
               </div>
             </div>

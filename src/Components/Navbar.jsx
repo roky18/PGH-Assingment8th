@@ -1,6 +1,7 @@
 import React from "react";
 import Logo from "../assets/logo.png";
 import git from "../assets/Vector.png";
+import { Link } from "react-router";
 const Navbar = () => {
   return (
     <div className="max-w-[1600px] mx-auto">
@@ -29,38 +30,53 @@ const Navbar = () => {
               className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
             >
               <li>
-                <a className="font-semibold">Home</a>
+                <Link to={"/"}>
+                  <a className="font-semibold">Home</a>
+                </Link>
               </li>
               <li>
                 <ul className="p-2">
-                  <li>
-                    <a className="font-semibold">Apps</a>
-                  </li>
-                  <li>
-                    <a className="font-semibold">Installation</a>
-                  </li>
+                  <Link to={"/apps"}>
+                    <li>
+                      <a className="font-semibold">Apps</a>
+                    </li>
+                  </Link>
+
+                  <Link to={"/installapps"}>
+                    <li>
+                      <a className="font-semibold">Installation</a>
+                    </li>
+                  </Link>
                 </ul>
               </li>
             </ul>
           </div>
-          <div className="flex items-center">
-            <img className="h-10 w-10" src={Logo} alt="" />
-            <a className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent text-xl font-bold">
-              HERO.IO
-            </a>
-          </div>
+          <Link to={"/"}>
+            <div className="flex items-center">
+              <img className="h-10 w-10" src={Logo} alt="" />
+              <a className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent text-xl font-bold">
+                HERO.IO
+              </a>
+            </div>
+          </Link>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="menu font-semibold menu-horizontal px-1">
-            <li>
-              <a>Home</a>
-            </li>
-            <li>
-              <summary>Apps</summary>
-            </li>
-            <li>
-              <a>Installation</a>
-            </li>
+            <Link to={"/"}>
+              <li>
+                <a>Home</a>
+              </li>
+            </Link>
+            <Link to={"/apps"}>
+              <li>
+                <summary>Apps</summary>
+              </li>
+            </Link>
+            <Link to={"/installapps"}>
+              <li>
+                <a>Installation</a>
+              </li>
+            </Link>
           </ul>
         </div>
         <div className="navbar-end">

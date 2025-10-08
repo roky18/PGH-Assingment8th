@@ -4,6 +4,8 @@ import Home from "../Pages/Home";
 import Apps from "../Pages/Apps";
 import MainLayouts from "../Layouts/MainLayouts";
 import Error from "../Pages/Error";
+import InstallApps from "../Pages/InstallApps";
+import AppsDetails from "../Pages/AppsDetails";
 
 const router = createBrowserRouter([
   {
@@ -15,11 +17,18 @@ const router = createBrowserRouter([
       {
         path: "/",
         Component: Home,
-        loader: () => fetch("../AppsData.json"),
       },
       {
         path: "/apps",
         Component: Apps,
+      },
+      {
+        path: "/installapps",
+        Component: InstallApps,
+      },
+      {
+        path: "/app/:id",
+        Component: AppsDetails,
       },
     ],
   },

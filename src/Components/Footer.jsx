@@ -2,7 +2,7 @@ import React from "react";
 import Logo from "../assets/logo.png";
 const Footer = () => {
   return (
-    <div div className="max-w-[1600px] mx-auto">
+    <div className="max-w-[1600px] mx-auto">
       <footer className="footer footer-horizontal footer-center bg-base-200 text-base-content rounded p-10">
         <img className="h-20 w-20" src={Logo} alt="" />
         <nav className="grid grid-flow-col gap-4">
