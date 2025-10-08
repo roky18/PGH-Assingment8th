@@ -30,11 +30,11 @@ const router = createBrowserRouter([
         path: "/app/:id",
         Component: AppsDetails,
       },
+      {
+        path: "*",
+        Component: Error,
+      },
     ],
-  },
-  {
-    path: "*",
-    Component: Error,
   },
 ]);
 

@@ -2,6 +2,7 @@ import React from "react";
 import Logo from "../assets/logo.png";
 import git from "../assets/Vector.png";
 import { Link } from "react-router";
+
 const Navbar = () => {
   return (
     <div className="max-w-[1600px] mx-auto">
@@ -29,26 +30,17 @@ const Navbar = () => {
               tabIndex={0}
               className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
             >
-              <li>
-                <Link to={"/"}>
-                  <a className="font-semibold">Home</a>
-                </Link>
-              </li>
-              <li>
-                <ul className="p-2">
-                  <Link to={"/apps"}>
-                    <li>
-                      <a className="font-semibold">Apps</a>
-                    </li>
-                  </Link>
+              <Link to={"/"}>
+                <a className="link link-hover  font-semibold">Home</a>
+              </Link>
 
-                  <Link to={"/installapps"}>
-                    <li>
-                      <a className="font-semibold">Installation</a>
-                    </li>
-                  </Link>
-                </ul>
-              </li>
+              <Link to={"/apps"}>
+                <a className="font-semibold link link-hover">Apps</a>
+              </Link>
+
+              <Link to={"/installapps"}>
+                <a className="font-semibold link link-hover">Installation</a>
+              </Link>
             </ul>
           </div>
           <Link to={"/"}>
@@ -60,24 +52,16 @@ const Navbar = () => {
             </div>
           </Link>
         </div>
-        <div className="navbar-center hidden lg:flex">
-          <ul className="menu font-semibold menu-horizontal px-1">
-            <Link to={"/"}>
-              <li>
-                <a>Home</a>
-              </li>
-            </Link>
-            <Link to={"/apps"}>
-              <li>
-                <summary>Apps</summary>
-              </li>
-            </Link>
-            <Link to={"/installapps"}>
-              <li>
-                <a>Installation</a>
-              </li>
-            </Link>
-          </ul>
+        <div className="navbar-center  font-bold gap-6 hidden lg:flex">
+          <Link to={"/"}>
+            <a className="link link-hover">Home</a>
+          </Link>
+          <Link to={"/apps"}>
+            <a className="link link-hover">Apps</a>
+          </Link>
+          <Link to={"/installapps"}>
+            <a className="link link-hover">Installation</a>
+          </Link>
         </div>
         <div className="navbar-end">
           <a
