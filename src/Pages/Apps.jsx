@@ -49,7 +49,7 @@ const Apps = () => {
                   <div>
                     <img className="w-5" src={dload} />
                   </div>
-                  <div>{app.downloads}</div>
+                  <div>{app.downloads}M</div>
                 </div>
                 <div className="flex gap-1 rounded-md items-center bg-[#fff0e1] p-1 text-amber-500 font-semibold">
                   <div>

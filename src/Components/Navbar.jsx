@@ -30,16 +30,19 @@ const Navbar = () => {
               tabIndex={0}
               className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
             >
-              <Link to={"/"}>
-                <a className="link link-hover  font-semibold">Home</a>
+              <Link to={"/"} className="link link-hover  font-semibold">
+                Home
               </Link>
 
-              <Link to={"/apps"}>
-                <a className="font-semibold link link-hover">Apps</a>
+              <Link to={"/apps"} className="font-semibold link link-hover">
+                Apps
               </Link>
 
-              <Link to={"/installapps"}>
-                <a className="font-semibold link link-hover">Installation</a>
+              <Link
+                to={"/installapps"}
+                className="font-semibold link link-hover"
+              >
+                Installation
               </Link>
             </ul>
           </div>
@@ -53,14 +56,14 @@ const Navbar = () => {
           </Link>
         </div>
         <div className="navbar-center  font-bold gap-6 hidden lg:flex">
-          <Link to={"/"}>
-            <a className="link link-hover">Home</a>
+          <Link to={"/"} className="link link-hover">
+            Home
           </Link>
-          <Link to={"/apps"}>
-            <a className="link link-hover">Apps</a>
+          <Link to={"/apps"} className="link link-hover">
+            Apps
           </Link>
-          <Link to={"/installapps"}>
-            <a className="link link-hover">Installation</a>
+          <Link to={"/installapps"} className="link link-hover">
+            Installation
           </Link>
         </div>
         <div className="navbar-end">
