@@ -7,7 +7,7 @@ import AppsCard from "../Components/AppsCard";
 import useApps from "../Hooks/useApps";
 
 const Home = () => {
-  const { apps, loading, error } = useApps();
+  const { apps } = useApps();
 
   const trendingapps = apps.slice(0, 8);
 

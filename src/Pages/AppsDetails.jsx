@@ -4,8 +4,22 @@ import useApps from "../Hooks/useApps";
 import str from "../assets/icon-ratings.png";
 import dload from "../assets/icon-downloads.png";
 import like from "../assets/icon-review.png";
+import { useState } from "react";
+import { toast, ToastContainer } from "react-toastify";
+import {
+  Bar,
+  BarChart,
+  CartesianGrid,
+  Legend,
+  Rectangle,
+  ResponsiveContainer,
+  Tooltip,
+  XAxis,
+  YAxis,
+} from "recharts";
 
 const AppsDetails = () => {
+  const [install, setInstall] = useState(false);
   const { id } = useParams();
   const { apps, loading } = useApps();
   const app = apps.find((a) => a.id === Number(id));
@@ -19,10 +33,31 @@ const AppsDetails = () => {
     size,
     reviews,
     description,
+    ratings,
   } = app;
+  const handleinstall = () => {
+    const existingList = JSON.parse(localStorage.getItem("install"));
+    let updateList = [];
+    if (existingList) {
+      const isDubble = existingList.some((p) => p.id === app.id);
+
+      if (isDubble) {
+        toast.error("Already Installed");
+        return;
+      }
+
+      updateList = [...existingList, app];
+    } else {
+      updateList.push(app);
+    }
+    localStorage.setItem("install", JSON.stringify(updateList));
+    setInstall(true);
+    toast.success("Install successfully");
+  };
 
   return (
     <div>
+      <ToastContainer position="top-center"></ToastContainer>
       <div className="hero-content max-w-[1600px] mx-auto flex-col lg:flex-row  bg-[#f5f5f5]">
         <img src={image} className="max-w-sm rounded-lg " />
         <div className="pl-5">
@@ -47,13 +82,35 @@ const AppsDetails = () => {
               <span className="text-2xl font-extrabold">{reviews}K</span>
             </aside>
           </div>
-          <button className="btn bg-[#00d390] text-white ">
-            Install Now ({size} MB)
+          <button
+            onClick={handleinstall}
+            disabled={install}
+            className="btn bg-[#00d390] text-white "
+          >
+            {install ? "Installed" : `Install Now (${size} MB)`}
           </button>
         </div>
       </div>
       <div className="max-w-[1600px] mx-auto px-10 bg-[#f5f5f5]">
         <h1 className="font-bold ">Ratings</h1>
+
+        <div className="bg-base-100 border rounded-xl p-4 h-80">
+          <ResponsiveContainer width="100%" height="100%">
+            <BarChart layout="vertical" data={[...ratings].reverse()}>
+              <CartesianGrid strokeDasharray="3 3" />
+              <XAxis type="number" />
+              <YAxis dataKey="name" type="category" />
+              <Tooltip />
+              <Legend />
+
+              <Bar
+                dataKey="count"
+                fill="#ff8811"
+                activeBar={<Rectangle fill="gold" stroke="purple" />}
+              />
+            </BarChart>
+          </ResponsiveContainer>
+        </div>
       </div>
       <div className="max-w-[1600px] mx-auto py-5 px-10 bg-[#f5f5f5]">
         <h1 className="font-bold py-4">Description</h1>

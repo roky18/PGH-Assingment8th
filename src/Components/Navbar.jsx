@@ -49,9 +49,9 @@ const Navbar = () => {
           <Link to={"/"}>
             <div className="flex items-center">
               <img className="h-10 w-10" src={Logo} alt="" />
-              <a className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent text-xl font-bold">
+              <div className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent text-xl font-bold">
                 HERO.IO
-              </a>
+              </div>
             </div>
           </Link>
         </div>
