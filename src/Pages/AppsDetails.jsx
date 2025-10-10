@@ -42,7 +42,7 @@ const AppsDetails = () => {
       const isDubble = existingList.some((p) => p.id === app.id);
 
       if (isDubble) {
-        toast.error("Already Installed");
+        toast.error("Already Installed ❔☹😞😟");
         return;
       }
 
@@ -52,7 +52,7 @@ const AppsDetails = () => {
     }
     localStorage.setItem("install", JSON.stringify(updateList));
     setInstall(true);
-    toast.success("Install successfully");
+    toast.success("Install successfully ✔😀🙂🤗");
   };
 
   return (

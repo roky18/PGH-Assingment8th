@@ -17,7 +17,7 @@ const InstallApps = () => {
 
     setInstallList(updateList);
     localStorage.setItem("install", JSON.stringify(updateList));
-    toast.warning("Unistall successfully");
+    toast.warning("Unistall successfully ❌😥😥😫 ");
   };
 
   return (

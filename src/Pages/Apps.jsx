@@ -3,6 +3,7 @@ import useApps from "../Hooks/useApps";
 import str from "../assets/icon-ratings.png";
 import dload from "../assets/icon-downloads.png";
 import { Link } from "react-router";
+import AppNotFound from "./AppNotFound";
 
 const Apps = () => {
   const [search, setSearch] = useState("");
@@ -15,7 +16,7 @@ const Apps = () => {
     : apps;
 
   return (
-    <div>
+    <div className="max-w-[1600px] mx-auto">
       <div className="flex flex-col items-center justify-center p-6">
         <h1 className="text-4xl font-bold">Our All Applications</h1>
         <p className="text-gray-500 text-xs">
@@ -23,7 +24,12 @@ const Apps = () => {
         </p>
       </div>
       <div className="flex justify-between items-center p-4">
-        <div className="font-semibold">({apps.length})Apps Found</div>
+        {search.trim() === "" || searchApps.length > 0 ? (
+          <div className="font-semibold">({apps.length})Apps Found</div>
+        ) : (
+          <div className="font-semibold">Apps Not Found</div>
+        )}
+
         <label className="input">
           <input
             value={search}
@@ -36,7 +42,7 @@ const Apps = () => {
         </label>
       </div>
       {searchApps.length === 0 ? (
-        <div>passinato ererereerere</div>
+        <AppNotFound></AppNotFound>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 px-4 gap-8">
           {searchApps.map((app) => (
