@@ -11,7 +11,7 @@ const AppNotFound = () => {
         The App you are requesting is not found on our system. please try
         another apps
       </p>
-      <Link to={"/apps"}>
+      <Link to={"/"}>
         <button className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white flex mx-auto mb-6 mt-3 px-6">
           Go Back!
         </button>
