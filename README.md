@@ -6,17 +6,17 @@
 
 # 2..-->>"axios": "^1.12.2",
 
-# 3..-->>"react": "^19.1.1",
+# 3>"react"
 
-# 4..-->>"react-dom": "^19.1.1",
+# 4>"react-dom"
 
-# 5..-->>"react-router": "^7.9.3",
+# 5>"react-router"
 
-# 6..-->>"react-toastify": "^11.0.5",
+# 6>"react-toastify"
 
-# 6..-->> "recharts": "^3.2.1",
+# 6> "recharts"
 
-# 6..-->>"tailwindcss": "^4.1.14"
+# 6>"tailwindcss"
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
