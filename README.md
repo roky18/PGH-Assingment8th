@@ -2,21 +2,21 @@
 
 # The technology that has been used is...
 
-# 1..-->>"@tailwindcss/vite": "^4.1.14",
+# 1.>"@tailwindcss/vite"
 
-# 2..-->>"axios": "^1.12.2",
+# 2.>"axios"
 
-# 3>"react"
+# 3.>"react"
 
-# 4>"react-dom"
+# 4.>"react-dom"
 
-# 5>"react-router"
+# 5.>"react-router"
 
-# 6>"react-toastify"
+# 6.>"react-toastify"
 
-# 6> "recharts"
+# 6.> "recharts"
 
-# 6>"tailwindcss"
+# 6.>"tailwindcss"
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
