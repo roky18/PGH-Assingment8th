@@ -9,6 +9,7 @@ const Apps = () => {
 
   const { apps } = useApps();
   const trem = search.trim().toLocaleLowerCase();
+
   const searchApps = trem
     ? apps.filter((apps) => apps.title.toLocaleLowerCase().includes(trem))
     : apps;
@@ -34,34 +35,38 @@ const Apps = () => {
           />
         </label>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 px-4 gap-8">
-        {searchApps.map((app) => (
-          <Link key={app.id} to={`/app/${app.id}`}>
-            <div className="card bg-base-100 w-96 h-80 object-cover shadow-xl p-4 hover:scale-105 transition ease-in-out ">
-              <figure>
-                <img className="rounded-xl" src={app.image} />
-              </figure>
-              <div className="card-body ">
-                <h2 className="card-title">{app.title}</h2>
-              </div>
-              <div className="flex justify-between">
-                <div className="flex gap-1 rounded-md items-center bg-[#f1f5e8] p-1 text-green-500 font-semibold">
-                  <div>
-                    <img className="w-5" src={dload} />
-                  </div>
-                  <div>{app.downloads}M</div>
+      {searchApps.length === 0 ? (
+        <div>passinato ererereerere</div>
+      ) : (
+        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 px-4 gap-8">
+          {searchApps.map((app) => (
+            <Link key={app.id} to={`/app/${app.id}`}>
+              <div className="card bg-base-100 w-96 h-80 object-cover shadow-xl p-4 hover:scale-105 transition ease-in-out ">
+                <figure>
+                  <img className="rounded-xl" src={app.image} />
+                </figure>
+                <div className="card-body ">
+                  <h2 className="card-title">{app.title}</h2>
                 </div>
-                <div className="flex gap-1 rounded-md items-center bg-[#fff0e1] p-1 text-amber-500 font-semibold">
-                  <div>
-                    <img className="w-5" src={str} />
+                <div className="flex justify-between">
+                  <div className="flex gap-1 rounded-md items-center bg-[#f1f5e8] p-1 text-green-500 font-semibold">
+                    <div>
+                      <img className="w-5" src={dload} />
+                    </div>
+                    <div>{app.downloads}M</div>
                   </div>
-                  <div>{app.ratingAvg}</div>
+                  <div className="flex gap-1 rounded-md items-center bg-[#fff0e1] p-1 text-amber-500 font-semibold">
+                    <div>
+                      <img className="w-5" src={str} />
+                    </div>
+                    <div>{app.ratingAvg}</div>
+                  </div>
                 </div>
               </div>
-            </div>
-          </Link>
-        ))}
-      </div>
+            </Link>
+          ))}
+        </div>
+      )}
     </div>
   );
 };

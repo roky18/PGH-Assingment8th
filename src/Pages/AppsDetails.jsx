@@ -94,7 +94,7 @@ const AppsDetails = () => {
       <div className="max-w-[1600px] mx-auto px-10 bg-[#f5f5f5]">
         <h1 className="font-bold ">Ratings</h1>
 
-        <div className="bg-base-100 border rounded-xl p-4 h-80">
+        <div className="bg-[#f5f5f5] border rounded-xl p-4 h-80">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart layout="vertical" data={[...ratings].reverse()}>
               <CartesianGrid strokeDasharray="3 3" />

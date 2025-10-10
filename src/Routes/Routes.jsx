@@ -6,6 +6,7 @@ import MainLayouts from "../Layouts/MainLayouts";
 import Error from "../Pages/Error";
 import InstallApps from "../Pages/InstallApps";
 import AppsDetails from "../Pages/AppsDetails";
+import AppNotFound from "../Pages/AppNotFound";
 
 const router = createBrowserRouter([
   {
@@ -29,6 +30,10 @@ const router = createBrowserRouter([
       {
         path: "/app/:id",
         Component: AppsDetails,
+      },
+      {
+        path: "/app/*",
+        Component: AppNotFound,
       },
       {
         path: "*",
